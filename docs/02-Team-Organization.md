@@ -109,6 +109,12 @@ This modular approach allowed individual team members
 to develop their subsystems independently while
 maintaining compatibility with the overall system.
 
+| Team Member | Subsystem Responsibility |
+|---|---|
+| Brendan Laskowski | Atmospheric pressure sensing |
+| Branden Cluff | Lux light sensing |
+| Sidra Elsaady | Day/Night sensing |
+| Zander Boward | LCD display |
 ---
 
 ## Team Coordination, Accountability & Conflict Resolution
