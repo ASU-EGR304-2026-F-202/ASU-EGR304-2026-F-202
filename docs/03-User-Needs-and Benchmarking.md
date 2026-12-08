@@ -55,7 +55,7 @@ title: User Needs and Benchmarking
 
 ---
 
-#### 3. [Sainlogic Smart WiFi Weather Station with Rain Gauge and Wind Speed, 24/7 AI Weather Forecast by Weatherseed®, Wireless Indoor Outdoor, APP Alerts, 2-Year Data Export](https://www.amazon.com/Sainlogic-Weather-Forecast-Weatherseed%C2%AE-Wireless/dp/B0GXFC21DP/))
+#### 3. [Sainlogic Smart WiFi Weather Station with Rain Gauge and Wind Speed, 24/7 AI Weather Forecast by Weatherseed®, Wireless Indoor Outdoor, APP Alerts, 2-Year Data Export](https://www.amazon.com/Sainlogic-Weather-Forecast-Weatherseed%C2%AE-Wireless/dp/B0GXFC21DP/)
 
 ![](image/7145YTGGj7L._SL1500_.jpg)
 
@@ -76,7 +76,7 @@ title: User Needs and Benchmarking
 | "Easy set up and decent display. The Weatherseed app leaves a bit to be desired, as does the info it provides to Weather Underground I had a station from a different manufacturer at our prior home that sent the info from the barometer to WU. This Sainlogic unit does not. Had I known the two item mentioned above I would not have purchased this unit" | 1. he mobile application provides a robust and feature-rich user interface. (explicit)<br>2. The system transmits all local sensor parameters (including barometric pressure) to third-party weather services. (explicit)<br>3. Product documentation explicitly lists data field limitations for third-party integrations prior to purchase. (latent) |
 
 ---
-#### 4. [VEVOR 7-in-1 Wi-Fi Weather Station with APP, 7.5-Inch VA Display, Solar Powered Outdoor Sensor, Rain Gauge, Indoor Outdoor for Weather Forecast, Wind Speed, Temperature, Humidity, Rainfall]([https://www.amazon.com/Sainlogic-Weather-Forecast-Weatherseed%C2%AE-Wireless/dp/B0GXFC21DP/)](https://www.amazon.com/VEVOR-Wi-Fi-Weather-Station-Temperature/dp/B0FM3CVKNL/))
+#### 4. [VEVOR 7-in-1 Wi-Fi Weather Station with APP, 7.5-Inch VA Display, Solar Powered Outdoor Sensor, Rain Gauge, Indoor Outdoor for Weather Forecast, Wind Speed, Temperature, Humidity, Rainfall](https://www.amazon.com/VEVOR-Wi-Fi-Weather-Station-Temperature/dp/B0FM3CVKNL/)
 
 ![](image/Vendor.jpg)
 
@@ -122,8 +122,6 @@ title: User Needs and Benchmarking
 
 
 ## Organized Need Statements
-
-### First Placement
 
 ### Grouped with categories
 
