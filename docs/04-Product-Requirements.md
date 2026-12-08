@@ -28,6 +28,16 @@ hobbyists.
 The primary goal is to successfully integrate the individual
 subsystems into a functional PCB-based prototype.
 
+The original project requirements included relative humidity
+measurement. However, following the failure of the humidity
+sensor during the final stages of development, the team
+replaced this functionality with day/night detection.
+
+The final prototype prioritizes functional environmental
+sensing, communication, and subsystem integration. Several
+physical enclosure and portability requirements remain
+objectives for future development.
+
 ## Stakeholders
 
 * **Target group:** Beginner hobbyists who have an interest in gardening, meteorology, environmental monitoring, or electronics.
