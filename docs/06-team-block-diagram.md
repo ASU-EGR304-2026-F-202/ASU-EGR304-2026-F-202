@@ -107,4 +107,4 @@ maintainability, and troubleshooting capabilities.
 The final team block diagram and its editable source
 files are available below.
 
-[Download Team Block Diagram Source Files](Team-Block-Diagram.zip)
+[Download Team Block Diagram Source Files](team-block-diagram.zip)
