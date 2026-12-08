@@ -4,16 +4,45 @@ title: Product Requirements
 
 ## Project Objective
 
-This project aims to design and develop a compact environmental monitoring device capable of measuring and displaying atmospheric pressure, relative humidity, and ambient light levels in real time. The system will integrate multiple environmental sensors, a microcontroller, and a display onto a PCB to provide users with clear and easily accessible environmental measurements. The device will target a relative humidity measurement range of 0–100% RH with an accuracy of approximately ±3% RH, an atmospheric pressure range of approximately 300–1100 hPa with an accuracy of approximately ±5% hPa, and an ambient light measurement range of at least 0–10,000 lux. Measurements will be updated and displayed at least once every two seconds. The product will prioritize reliable sensor operation, measurement accuracy, readability, compact size, and ease of use. Components will be selected based on cost, availability, power requirements, and compatibility with the PCB design. The primary goal is to successfully integrate the sensors, microcontroller, power circuitry, and display into a functional PCB-based prototype.
+The Weather Reader project focused on designing and
+developing an environmental monitoring device capable
+of measuring and displaying atmospheric pressure,
+relative humidity, and ambient light levels.
+
+The final system integrates four interconnected PCBs,
+incorporating environmental sensors, microcontrollers,
+power regulation circuitry, and a central LCD display.
+
+The original design targets included a relative humidity
+measurement range of 0–100% RH with an accuracy of
+approximately ±3% RH, an atmospheric pressure measurement
+range of 300–1100 hPa, and an ambient light measurement
+range of at least 0–10,000 lux.
+
+The target display refresh interval was two seconds
+or less.
+
+The product prioritizes reliable sensor operation,
+measurement accuracy, readability, modularity, and
+ease of use.
+
+Components were selected based on cost, availability,
+power requirements, and compatibility with the
+individual subsystem designs.
+
+The primary goal was to integrate the four individual
+subsystems into a functional environmental monitoring
+prototype.
 
 ## Stakeholders
 
-* **Target group:** Middle-income adults approximately 20–50 years old who have an interest in gardening, meteorology, environmental monitoring, or electronics.
-* **Target purchaser:** Gardening and meteorology enthusiasts or hobbyists who want an affordable way to monitor local environmental conditions.
+## Stakeholders
+
+* **Target group:** Beginner hobbyists who have an interest in gardening, meteorology, environmental monitoring, or electronics.
+* **Target purchaser:** Gardening and meteorology enthusiasts or beginner hobbyists who want an affordable and easy-to-use way to monitor local environmental conditions.
 * **Customer service:** Responsible for providing users with instructions for setup, operation, troubleshooting, and interpretation of sensor measurements through an instruction manual and instructional video.
 * **Marketing & Sales division:** Responsible for advertising the product to gardening and weather enthusiasts through locations such as botanical gardens, nurseries, garden centers, and online hobbyist communities.
 * **Retailers:** Require a product that can be safely transported and stored under reasonable variations in temperature, humidity, atmospheric pressure, and vibration.
-
 ## Use Cases
 
 ### User Story #1: Janelle
@@ -38,8 +67,8 @@ Marcus lives in the Valley of the Sun, where extreme heat, low humidity, intense
     * 2.2 The product shall measure an atmospheric pressure range of approximately 300–1100 hPa with an accuracy of approximately ±5% hPa. (P10)
     * 2.3 The product shall measure an ambient light measurement range of at least 0–10,000 lux. (P9)
     * 2.4 Measurements will be updated and displayed at least once every two seconds. (P8)
-    * 2.5 The microcontroller shall be capable of receiving and correctly interpreting signals sent by teammates' subsystems over the shared ribbon connector. (P8)
-    * 2.6 The microcontroller shall be capable of transmitting correctly formatted signals to teammates' subsystems over the shared ribbon connector. (P8)
+    * 2.5 Receive test messages from teammates' subsystems through the designated communication pins and confirm correct interpretation.
+    * 2.6 Transmit formatted test messages through the designated communication pins and confirm successful reception and interpretation by the receiving subsystem.
 
 3. **Interactivity & User Experience**
     * 3.1 The product shall display current humidity, pressure, and ambient light readings simultaneously on a single screen, legible in direct sunlight. (P8)
@@ -51,7 +80,7 @@ Marcus lives in the Valley of the Sun, where extreme heat, low humidity, intense
     * 4.3 The enclosure shall be offered in at least one weather-resistant finish suited to prolonged outdoor exposure. (P2)
 
 5. **Manufacturing**
-    * 5.1 The PCB shall be producible using standard surface-mount assembly processes available to the team. (P9)
+   * 5.1 The PCBs shall be manufacturable and assemblable using standard through-hole and surface-mount components and assembly processes available to the team. (P9)
     * 5.2 All components shall be sourced from suppliers with verified availability at the time of order to avoid production delays. (P7)
     * 5.3 The enclosure shall be manufacturable within the course's budget. (P6)
 
