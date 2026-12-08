@@ -30,8 +30,9 @@ the team's environmental monitoring system.
 ## Project Summary
 
 The Weather Reader is an embedded environmental monitoring
-system designed and developed by Team 202.
-
+system designed and developed by Team 202 for beginner
+hobbyists interested in gardening, meteorology,
+environmental monitoring, and electronics.
 The system incorporates four individually designed,
 manufactured, assembled, and programmed printed circuit
 boards that operate together to collect and display
@@ -40,8 +41,8 @@ environmental measurements.
 The system consists of four primary subsystems:
 
 - Atmospheric pressure sensing
-- Humidity sensing
-- Light sensing
+- Day/night detection
+- Ambient light intensity sensing
 - Central LCD display
 
 Each sensing subsystem collects and processes environmental
