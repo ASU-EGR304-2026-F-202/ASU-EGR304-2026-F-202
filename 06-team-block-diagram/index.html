@@ -15,7 +15,7 @@
         <link rel="prev" href="../05-design-ideation/">
       
       
-        <link rel="next" href="../Appendix/App-Team-Org/">
+        <link rel="next" href="../07-Reflection/">
       
       
       <link rel="icon" href="../static/logo304.png">
@@ -303,6 +303,57 @@
   
   
   
+    <li class="md-tabs__item">
+      <a href="../07-Reflection/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Reflection
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../08-Team-Version-2/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Version 2.0
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../10-Resources.md" class="md-tabs__link">
+        
+  
+    
+  
+  Team Resources
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
     
     
       <li class="md-tabs__item">
@@ -527,18 +578,45 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#research-question" class="md-nav__link">
+  <a href="#design-considerations" class="md-nav__link">
     <span class="md-ellipsis">
-      Research Question
+      Design Considerations
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#images" class="md-nav__link">
+  <a href="#final-team-block-diagram" class="md-nav__link">
     <span class="md-ellipsis">
-      Images
+      Final Team Block Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#design-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design Decisions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#communication-and-message-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Communication and Message Structure
     </span>
   </a>
   
@@ -553,10 +631,79 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resources
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-Reflection/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Reflection
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-Team-Version-2/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Version 2.0
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-Resources.md" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Resources
+  </span>
+  
+
+      </a>
     </li>
   
 
@@ -641,18 +788,45 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#research-question" class="md-nav__link">
+  <a href="#design-considerations" class="md-nav__link">
     <span class="md-ellipsis">
-      Research Question
+      Design Considerations
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#images" class="md-nav__link">
+  <a href="#final-team-block-diagram" class="md-nav__link">
     <span class="md-ellipsis">
-      Images
+      Final Team Block Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#design-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design Decisions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#communication-and-message-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Communication and Message Structure
     </span>
   </a>
   
@@ -662,6 +836,15 @@
   <a href="#conclusion" class="md-nav__link">
     <span class="md-ellipsis">
       Conclusion
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resources
     </span>
   </a>
   
@@ -693,17 +876,111 @@
   <h1>Block Diagram</h1>
 
 <h2 id="introduction">Introduction</h2>
-<p>Our design idea was to have three separate sensor PCB's each transmit a through a UART connection to a LCD screen. </p>
-<h2 id="research-question">Research Question</h2>
+<p>The final team design consists of three independent
+sensor PCBs and a centralized LCD display subsystem.</p>
+<p>Each sensor subsystem collects and processes environmental
+measurements before transmitting digital data to the
+LCD display subsystem through UART communication.</p>
+<p>The modular design allows each subsystem to operate
+independently while contributing to the functionality
+of the complete environmental monitoring system.</p>
+<h2 id="design-considerations">Design Considerations</h2>
+<p>The following questions were considered during the
+development of the team block diagram:</p>
 <ul>
-<li>What communication type will be used?</li>
-<li>What ports will be used?</li>
-<li>What are the primary in PCB components involved?</li>
+<li>What communication protocol should be used?</li>
+<li>What microcontroller ports should be assigned?</li>
+<li>What are the primary components of each subsystem?</li>
+<li>How should power and ground connections be organized?</li>
+<li>How can independent subsystem testing be simplified?</li>
 </ul>
-<h2 id="images">Images</h2>
-<p>Team Block Diagram<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://github.com/user-attachments/assets/8f5a407c-f3a1-41f6-b56a-b26be2ab0def" data-desc-position="bottom"><img width="2550" height="1722" alt="image" src="https://github.com/user-attachments/assets/8f5a407c-f3a1-41f6-b56a-b26be2ab0def"></a></p>
+<h2 id="final-team-block-diagram">Final Team Block Diagram</h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://github.com/user-attachments/assets/8374a7d5-2f82-45af-b17f-0fd5016c8a6e" data-desc-position="bottom"><img width="1167" height="822" alt="Final Team Block Diagram" src="https://github.com/user-attachments/assets/8374a7d5-2f82-45af-b17f-0fd5016c8a6e"></a></p>
+<p><strong>Figure 1:</strong> Final environmental monitoring system
+block diagram.</p>
+<h2 id="design-decisions">Design Decisions</h2>
+<p>UART was selected as the communication protocol because
+of its simplicity, compatibility with the selected
+microcontrollers, and the team's previous experience
+with serial communication.</p>
+<p>Three separate ribbon cable connections were selected
+to allow each sensor subsystem to communicate independently
+with the LCD display subsystem.</p>
+<p>This arrangement simplifies troubleshooting by allowing
+individual subsystems and communication connections to
+be tested independently.</p>
+<p>The modular architecture also allows individual
+subsystems to be repaired or modified without requiring
+significant changes to the remaining subsystems.</p>
+<h2 id="product-requirements">Product Requirements</h2>
+<p>The team block diagram supports the product requirements
+through the following design features:</p>
+<table>
+<thead>
+<tr>
+<th>Design Feature</th>
+<th>Contribution to Product Requirements</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Independent Sensor Subsystems</td>
+<td>Collect individual environmental measurements.</td>
+</tr>
+<tr>
+<td>Microcontrollers</td>
+<td>Process sensor measurements and generate digital data.</td>
+</tr>
+<tr>
+<td>UART Communication</td>
+<td>Transfers numerical measurements to the LCD subsystem.</td>
+</tr>
+<tr>
+<td>Ribbon Cable Connections</td>
+<td>Provides standardized connections between subsystems.</td>
+</tr>
+<tr>
+<td>Voltage Regulation</td>
+<td>Provides appropriate operating voltages for subsystem components.</td>
+</tr>
+<tr>
+<td>LCD Display</td>
+<td>Presents environmental measurements to the user.</td>
+</tr>
+<tr>
+<td>Modular Architecture</td>
+<td>Simplifies assembly, testing, maintenance, and troubleshooting.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="communication-and-message-structure">Communication and Message Structure</h2>
+<p>The system uses one-way UART communication from each
+sensor subsystem to the LCD display subsystem.</p>
+<p>Each sensor subsystem processes its measurements locally
+before transmitting the resulting numerical data.</p>
+<p>The message structure allows the receiving subsystem
+to identify the measurement type and extract the
+corresponding numerical value.</p>
+<p>For example, the pressure-sensing subsystem transmits
+messages using the following format:</p>
+<p><code>PRESS,1013.2</code></p>
+<p>The identifier indicates that the transmitted value
+represents atmospheric pressure, while the numerical
+portion represents the measured pressure in hPa.</p>
+<p>Using an identifiable message structure simplifies
+data processing and allows the LCD subsystem to
+distinguish between different environmental measurements.</p>
 <h2 id="conclusion">Conclusion</h2>
-<p>We will use UART due to the requirement of displaying actual numbers and team familiarity, three separate ribbon cables with UART communication for easier troubleshooting, and there will only be 1 way communication from sensors to LCD.</p>
+<p>The final team design uses UART communication and
+three independent ribbon cable connections to integrate
+the sensor subsystems with a centralized LCD display.</p>
+<p>This architecture supports the environmental monitoring
+requirements while improving subsystem independence,
+maintainability, and troubleshooting capabilities.</p>
+<h2 id="resources">Resources</h2>
+<p>The final team block diagram and its editable source
+files are available below.</p>
+<p><a href="../Team-Block-Diagram.zip">Download Team Block Diagram Source Files</a></p>
 
 
 
@@ -759,13 +1036,13 @@
         
         
           
-          <a href="../Appendix/App-Team-Org/" class="md-footer__link md-footer__link--next" aria-label="Next: Team Organization">
+          <a href="../07-Reflection/" class="md-footer__link md-footer__link--next" aria-label="Next: Team Reflection">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Team Organization
+                Team Reflection
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -782,7 +1059,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright © 2025 team-name-here
+      Copyright © 2026 Fall EGR304 Team 202
     </div>
   
   

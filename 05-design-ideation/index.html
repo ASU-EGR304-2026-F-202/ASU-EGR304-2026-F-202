@@ -303,6 +303,57 @@
   
   
   
+    <li class="md-tabs__item">
+      <a href="../07-Reflection/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Reflection
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../08-Team-Version-2/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Version 2.0
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../10-Resources.md" class="md-tabs__link">
+        
+  
+    
+  
+  Team Resources
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
     
     
       <li class="md-tabs__item">
@@ -618,6 +669,33 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#6-final-design-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Final Design Selection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-deviations-from-original-design-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Deviations from Original Design Concepts
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Conclusion
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -638,6 +716,66 @@
   
   <span class="md-ellipsis">
     Block Diagram
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-Reflection/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Reflection
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-Team-Version-2/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Version 2.0
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-Resources.md" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Resources
   </span>
   
 
@@ -830,6 +968,33 @@
   <a href="#5-ideation-process" class="md-nav__link">
     <span class="md-ellipsis">
       5. Ideation Process
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-final-design-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Final Design Selection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-deviations-from-original-design-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Deviations from Original Design Concepts
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Conclusion
     </span>
   </a>
   
@@ -1864,6 +2029,95 @@
 <p>Next, the team discussed possible categories and agreed on functional groupings. Ideas were recorded without criticism so that conventional, unconventional, and incremental options could all be captured. For example, the need to measure light produced ideas involving sensor selection, automatic ranging, optical windows, diffusers, warnings, and display behavior. The need to communicate with other PCBs produced alternatives involving analog inputs, digital inputs, UART, message formats, checksums, and data-ready signals.</p>
 <p>After the initial 100 ideas were recorded, the team reorganized them by intended function. No ideas were deleted. Each participant independently highlighted preferred features in a different color. The team then reviewed the ideas one at a time; each person explained the reasoning behind their choices, and the group discussed feasibility, importance, cost, testability, and compatibility with the required system. The group reached a unanimous decision on the top three ideas in each category. This discussion also led to refinements, including a mesh filter behind the ventilation openings to keep debris out while maintaining airflow.</p>
 <p>Finally, the team recombined the strongest features into three different fulldevice concepts. Brendan's concept prioritizes a polished outdoor wall/pole mount with strong weather protection and a clear user interface. Branden's concept prioritizes modular construction, a compact battery system, and flexible wall installation. Zander's concept prioritizes isolated sensor chambers, threaded PCB mounting points, and a clearly annotated CAD enclosure. Comparing these alternatives makes the tradeoffs visible without discarding features that may be useful during later development.</p>
+<h2 id="6-final-design-selection">6. Final Design Selection</h2>
+<p>The final design prioritized the primary environmental
+monitoring functions rather than the physical enclosure
+features proposed during the initial ideation process.</p>
+<p>The team implemented three independent sensor PCBs
+that communicate environmental measurements to a
+centralized LCD display subsystem using UART.</p>
+<p>During the final stages of assembly and testing,
+the humidity sensor failed. Due to the limited time
+remaining before the project deadline, the team
+replaced the humidity-sensing function with a
+day/night detection sensor.</p>
+<p>This modification allowed the team to maintain
+three functional sensing subsystems while preserving
+the existing communication architecture.</p>
+<p>None of the three proposed enclosure concepts
+were implemented in the final prototype.</p>
+<h2 id="7-deviations-from-original-design-concepts">7. Deviations from Original Design Concepts</h2>
+<table>
+<thead>
+<tr>
+<th>Proposed Feature</th>
+<th>Final Implementation</th>
+<th>Reason for Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Humidity measurement</td>
+<td>Day/night detection</td>
+<td>Humidity sensor failure late in development</td>
+</tr>
+<tr>
+<td>Weather-resistant enclosure</td>
+<td>Not implemented</td>
+<td>Electronic functionality prioritized</td>
+</tr>
+<tr>
+<td>3D-printed housing</td>
+<td>Not implemented</td>
+<td>Electronic functionality prioritized</td>
+</tr>
+<tr>
+<td>Replaceable batteries</td>
+<td>External DC power supplies</td>
+<td>Simplified power delivery</td>
+</tr>
+<tr>
+<td>Wall and pole mounting</td>
+<td>Not implemented</td>
+<td>Physical enclosure not constructed</td>
+</tr>
+<tr>
+<td>Protected ventilation openings</td>
+<td>Not implemented</td>
+<td>Physical enclosure not constructed</td>
+</tr>
+<tr>
+<td>Isolated sensor chambers</td>
+<td>Not implemented</td>
+<td>Physical enclosure not constructed</td>
+</tr>
+<tr>
+<td>Keyed ribbon cable connectors</td>
+<td>Standard header connections where applicable</td>
+<td>Simplified assembly</td>
+</tr>
+</tbody>
+</table>
+<p>The team prioritized PCB design, manufacturing,
+assembly, sensor functionality, and communication
+between subsystems.</p>
+<p>The unexpected humidity sensor failure required
+the team to adapt its original design. Replacing
+the failed sensor with a day/night sensor allowed
+the team to retain the modular system architecture
+without requiring a complete system redesign.</p>
+<h2 id="8-conclusion">8. Conclusion</h2>
+<p>Although the final prototype differed from the
+original design concepts, the ideation process
+helped establish the primary functional requirements
+and overall system architecture.</p>
+<p>The final system focused on atmospheric pressure
+measurement, ambient light measurement, day/night
+detection, UART communication, and displaying
+measurements to the user.</p>
+<p>Future development could restore humidity measurement
+and incorporate the physical protection, portability,
+and mounting features identified during ideation.</p>
 
 
 
@@ -1942,7 +2196,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright © 2025 team-name-here
+      Copyright © 2026 Fall EGR304 Team 202
     </div>
   
   

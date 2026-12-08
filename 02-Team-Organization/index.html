@@ -303,6 +303,57 @@
   
   
   
+    <li class="md-tabs__item">
+      <a href="../07-Reflection/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Reflection
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../08-Team-Version-2/" class="md-tabs__link">
+        
+  
+    
+  
+  Team Version 2.0
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../10-Resources.md" class="md-tabs__link">
+        
+  
+    
+  
+  Team Resources
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
     
     
       <li class="md-tabs__item">
@@ -537,6 +588,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#final-technical-organization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Technical Organization
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#team-coordination-accountability-conflict-resolution" class="md-nav__link">
     <span class="md-ellipsis">
       Team Coordination, Accountability &amp; Conflict Resolution
@@ -634,6 +694,66 @@
   
   <span class="md-ellipsis">
     Block Diagram
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-Reflection/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Reflection
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-Team-Version-2/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Version 2.0
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-Resources.md" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Team Resources
   </span>
   
 
@@ -812,6 +932,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#final-technical-organization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Technical Organization
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#team-coordination-accountability-conflict-resolution" class="md-nav__link">
     <span class="md-ellipsis">
       Team Coordination, Accountability &amp; Conflict Resolution
@@ -870,10 +999,24 @@
 <hr>
 <h2 id="product-mission-statement">Product Mission Statement</h2>
 <blockquote>
-<p>"To design and construct a reliable, embedded system that delivers accurate data processing and transparent hardware feedback for practical user applications."</p>
+<p>"To design and construct a reliable, modular embedded
+system that accurately measures, processes, communicates,
+and displays environmental data through integrated
+hardware and software."</p>
 </blockquote>
-<p><strong>Mission Context:</strong><br>
-This mission statement defines the distilled purpose of our physical device. Our goal is to bridge the gap between low-level hardware control and clear system status representation, prioritizing functional stability, modular design, and user accessibility.</p>
+<p><strong>Mission Context:</strong></p>
+<p><strong>Mission Context:</strong></p>
+<p>The Weather Reader was developed to provide beginner
+hobbyists with accessible environmental measurements
+through a central LCD display.</p>
+<p>The final system incorporates four interconnected
+PCBs responsible for atmospheric pressure sensing,
+day/night detection, ambient light intensity sensing,
+and displaying environmental measurements.</p>
+<p>The system prioritizes functional reliability,
+modular hardware design, accurate data processing,
+ease of use, and effective communication between
+subsystems.</p>
 <hr>
 <h2 id="communication-plan">Communication Plan</h2>
 <h3 id="table-1-team-member-communication-modes">Table 1: Team Member Communication Modes</h3>
@@ -965,6 +1108,55 @@ This mission statement defines the distilled purpose of our physical device. Our
 <li><strong>Technical Task Allocation:</strong> responsibilities (firmware, PCB capture, hardware testing) will be assigned based on individual skill goals and reviewed during weekly meetings.</li>
 </ul>
 <hr>
+<h2 id="final-technical-organization">Final Technical Organization</h2>
+<p>The final Weather Reader system consists of four
+individually developed embedded subsystems:</p>
+<ul>
+<li>Atmospheric pressure sensing</li>
+<li>Day/night detection</li>
+<li>Ambient light intensity sensing</li>
+<li>Central LCD display</li>
+</ul>
+<p>Each team member was responsible for the component
+selection, electrical design, PCB layout, manufacturing
+preparation, assembly, firmware development, and
+verification of their individual subsystem.</p>
+<p>The team collectively coordinated communication
+protocols, hardware interfaces, subsystem integration,
+troubleshooting, and final system verification.</p>
+<p>This modular approach allowed individual team members
+to develop their subsystems independently while
+maintaining compatibility with the overall system.</p>
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Subsystem Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brendan Laskowski</td>
+<td>Atmospheric pressure sensing</td>
+</tr>
+<tr>
+<td>Branden Cluff</td>
+<td>Lux light sensing</td>
+</tr>
+<tr>
+<td>Sidra Elsaady</td>
+<td>Day/Night sensing</td>
+</tr>
+<tr>
+<td>Zander Boward</td>
+<td>LCD display</td>
+</tr>
+<tr>
+<td>---</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="team-coordination-accountability-conflict-resolution">Team Coordination, Accountability &amp; Conflict Resolution</h2>
 <ul>
 <li><strong>Assignment Sign-off:</strong> Every deliverable must be reviewed and approved by all team members before final submission.</li>
@@ -1059,7 +1251,7 @@ This mission statement defines the distilled purpose of our physical device. Our
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright © 2025 team-name-here
+      Copyright © 2026 Fall EGR304 Team 202
     </div>
   
   
