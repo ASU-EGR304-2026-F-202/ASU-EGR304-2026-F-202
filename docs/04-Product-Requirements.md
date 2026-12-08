@@ -4,35 +4,29 @@ title: Product Requirements
 
 ## Project Objective
 
-The Weather Reader project focused on designing and
-developing an environmental monitoring device capable
-of measuring and displaying atmospheric pressure,
-relative humidity, and ambient light levels.
+This project aims to design and develop a compact environmental
+monitoring device capable of measuring and displaying atmospheric
+pressure, ambient light levels, and day/night conditions in real time.
 
-The final system integrates four interconnected PCBs,
-incorporating environmental sensors, microcontrollers,
-power regulation circuitry, and a central LCD display.
+The system integrates multiple environmental sensors,
+microcontrollers, power regulation circuitry, and a central
+display across four interconnected PCBs to provide users
+with clear and easily accessible environmental information.
 
-The original design targets included a relative humidity
-measurement range of 0–100% RH with an accuracy of
-approximately ±3% RH, an atmospheric pressure measurement
-range of 300–1100 hPa, and an ambient light measurement
-range of at least 0–10,000 lux.
+The device targets an atmospheric pressure measurement range
+of approximately 300–1100 hPa and an ambient light measurement
+range of at least 0–10,000 lux. The day/night detection
+subsystem determines whether ambient conditions correspond
+to daytime or nighttime.
 
-The target display refresh interval was two seconds
-or less.
+Measurements are intended to be updated and displayed at
+least once every two seconds. The product prioritizes
+reliable sensor operation, measurement accuracy, readability,
+compact size, affordability, and ease of use for beginner
+hobbyists.
 
-The product prioritizes reliable sensor operation,
-measurement accuracy, readability, modularity, and
-ease of use.
-
-Components were selected based on cost, availability,
-power requirements, and compatibility with the
-individual subsystem designs.
-
-The primary goal was to integrate the four individual
-subsystems into a functional environmental monitoring
-prototype.
+The primary goal is to successfully integrate the individual
+subsystems into a functional PCB-based prototype.
 
 ## Stakeholders
 
@@ -54,14 +48,14 @@ Marcus lives in the Valley of the Sun, where extreme heat, low humidity, intense
 ## Aspects
 
 1. **Product Design**
-    * 1.1 The product shall contain sensors capable of measuring pressure, humidity, and ambient light. (P9)
+    * 1.1 The product shall contain sensors capable of measuring atmospheric pressure, ambient light, and detecting day/night conditions. (P9)
     * 1.2 The product will be in a completely contained unit to prevent water damage. (P8)
     * 1.3 The product will have accessible and replaceable batteries. (P7)
     * 1.4 The product shall connect to teammates' subsystems via an 8-wire ribbon cable using a 2x4 IDC header, following the team's shared pinout (5 digital I/O, 2 analog I/O, 1 ground). (P9)
     * 1.5 The product shall regulate incoming 9V power to a stable 5V supply for the microcontroller and sensors. (P10)
 
 2. **Functionality**
-    * 2.1 The product shall measure relative humidity from 0–100% RH with a target accuracy of ±3% RH. (P10)
+    * 	The product shall distinguish between daytime and nighttime based on ambient lighting conditions. (P10)
     * 2.2 The product shall measure an atmospheric pressure range of approximately 300–1100 hPa with an accuracy of approximately ±5% hPa. (P10)
     * 2.3 The product shall measure an ambient light measurement range of at least 0–10,000 lux. (P9)
     * 2.4 Measurements will be updated and displayed at least once every two seconds. (P8)
@@ -69,7 +63,7 @@ Marcus lives in the Valley of the Sun, where extreme heat, low humidity, intense
     * 2.6 Transmit formatted test messages through the designated communication pins and confirm successful reception and interpretation by the receiving subsystem.
 
 3. **Interactivity & User Experience**
-    * 3.1 The product shall display current humidity, pressure, and ambient light readings simultaneously on a single screen, legible in direct sunlight. (P8)
+    * 3.1 	The product shall display current atmospheric pressure, ambient light readings, and day/night status simultaneously on a single screen, legible in direct sunlight. (P8)
     * 3.2 The product shall use a display format that is understandable to a non-technical enthusiast. (P6)
 
 4. **Customization**
