@@ -101,3 +101,10 @@ the sensor subsystems with a centralized LCD display.
 This architecture supports the environmental monitoring
 requirements while improving subsystem independence,
 maintainability, and troubleshooting capabilities.
+
+## Resources
+
+The final team block diagram and its editable source
+files are available below.
+
+[Download Team Block Diagram Source Files](Team-Block-Diagram.zip)
