@@ -18,7 +18,8 @@ The following photograph shows the final assembled
 environmental monitoring system and its interconnected
 subsystems.
 
-PASTE TEAM SYSTEM PHOTOGRAPH HERE
+<img width="1195" height="1592" alt="image" src="https://github.com/user-attachments/assets/0934f7fd-e73c-46bd-ad2b-62d3ae6873ce" />
+
 
 ## Additional Resources
 
