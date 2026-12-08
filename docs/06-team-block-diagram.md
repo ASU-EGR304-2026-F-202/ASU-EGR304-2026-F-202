@@ -13,7 +13,8 @@ Our design idea was to have three separate sensor PCB's each transmit a through 
 
 ## Images
 
-Team Block Diagram<img width="2550" height="1722" alt="image" src="https://github.com/user-attachments/assets/8f5a407c-f3a1-41f6-b56a-b26be2ab0def" />
+Team Block Diagram <img width="1167" height="822" alt="image" src="https://github.com/user-attachments/assets/8374a7d5-2f82-45af-b17f-0fd5016c8a6e" />
+
 
 
 
