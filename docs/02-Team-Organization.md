@@ -115,6 +115,7 @@ maintaining compatibility with the overall system.
 | Branden Cluff | Lux light sensing |
 | Sidra Elsaady | Day/Night sensing |
 | Zander Boward | LCD display |
+
 ---
 
 ## Team Coordination, Accountability & Conflict Resolution
