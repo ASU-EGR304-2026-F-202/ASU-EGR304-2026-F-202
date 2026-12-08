@@ -286,3 +286,69 @@ title: User Needs and Benchmarking
 | **N98** | Power | Remote node operates continuously for at least 12–24 months on standard battery power. | Explicit | High |
 | **N99** | Power | Microcontroller power distribution network includes decoupling capacitors to suppress voltage dips during RF transmit. | Latent | High |
 | **N100** | Power | Outdoor unit circuit board features conformal coating protection against dew condensation and humidity. | Latent | High |
+
+## Application to Final Design
+
+The user needs and benchmarking research provided
+a foundation for the development of our environmental
+monitoring system.
+
+The team prioritized environmental sensing,
+measurement readability, subsystem communication,
+component affordability, and ease of assembly.
+
+Although the commercial products reviewed included
+advanced features such as wireless communication,
+mobile applications, solar power, and weather-resistant
+enclosures, the team focused on developing a functional
+wired electronic prototype.
+
+## Final User Needs Assessment
+
+| User Need | Final Implementation | Status |
+|---|---|---|
+| Atmospheric pressure measurement | Dedicated pressure-sensing PCB | Implemented |
+| Ambient light measurement | Dedicated light-sensing PCB | Implemented |
+| Relative humidity measurement | Replaced with day/night detection following sensor failure | Not Met |
+| Local display of measurements | Centralized LCD display | Implemented |
+| Subsystem communication | Wired UART communication | Implemented |
+| Modular sensor architecture | Independent sensor PCBs | Implemented |
+| Regulated power supply | External DC power supplies and voltage regulation | Implemented |
+| Measurement accuracy | Functional sensor testing performed, but full accuracy verification remains necessary | Partially Verified |
+| Weather-resistant enclosure | No protective enclosure constructed | Not Met |
+| Battery-powered operation | External DC power supplies used instead | Not Met |
+| Flexible mounting options | No mounting system constructed | Not Met |
+| Wireless communication | Wired communication selected instead | Not Implemented |
+
+## Lessons from Benchmarking
+
+The benchmarking research demonstrated that measurement
+accuracy, reliable communication, durability, and ease
+of use are important considerations for environmental
+monitoring products.
+
+The final prototype addressed several of these needs
+through independent sensing subsystems, regulated power,
+UART communication, and a centralized display.
+
+However, the unexpected humidity sensor failure and
+the absence of a protective enclosure demonstrate
+areas where the prototype could be improved.
+
+Future development would focus on restoring humidity
+measurement, improving measurement accuracy, and
+incorporating the physical protection and portability
+features identified during the initial benchmarking
+process.
+
+## Conclusion
+
+The user needs and benchmarking process helped
+establish the direction of the team's design and
+identify important features of environmental
+monitoring products.
+
+Although not all identified user needs were addressed
+in the final prototype, the research provided a
+foundation for the implemented design and established
+objectives for future development.
