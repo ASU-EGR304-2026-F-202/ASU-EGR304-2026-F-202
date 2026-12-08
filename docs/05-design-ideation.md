@@ -230,3 +230,64 @@ After the initial 100 ideas were recorded, the team reorganized them by intended
 
 Finally, the team recombined the strongest features into three different fulldevice concepts. Brendan's concept prioritizes a polished outdoor wall/pole mount with strong weather protection and a clear user interface. Branden's concept prioritizes modular construction, a compact battery system, and flexible wall installation. Zander's concept prioritizes isolated sensor chambers, threaded PCB mounting points, and a clearly annotated CAD enclosure. Comparing these alternatives makes the tradeoffs visible without discarding features that may be useful during later development.
 
+## 6. Final Design Selection
+
+The final design prioritized the primary environmental
+monitoring functions rather than the physical enclosure
+features proposed during the initial ideation process.
+
+The team implemented three independent sensor PCBs
+that communicate environmental measurements to a
+centralized LCD display subsystem using UART.
+
+During the final stages of assembly and testing,
+the humidity sensor failed. Due to the limited time
+remaining before the project deadline, the team
+replaced the humidity-sensing function with a
+day/night detection sensor.
+
+This modification allowed the team to maintain
+three functional sensing subsystems while preserving
+the existing communication architecture.
+
+None of the three proposed enclosure concepts
+were implemented in the final prototype.
+
+## 7. Deviations from Original Design Concepts
+
+| Proposed Feature | Final Implementation | Reason for Change |
+|---|---|---|
+| Humidity measurement | Day/night detection | Humidity sensor failure late in development |
+| Weather-resistant enclosure | Not implemented | Electronic functionality prioritized |
+| 3D-printed housing | Not implemented | Electronic functionality prioritized |
+| Replaceable batteries | External DC power supplies | Simplified power delivery |
+| Wall and pole mounting | Not implemented | Physical enclosure not constructed |
+| Protected ventilation openings | Not implemented | Physical enclosure not constructed |
+| Isolated sensor chambers | Not implemented | Physical enclosure not constructed |
+| Keyed ribbon cable connectors | Standard header connections where applicable | Simplified assembly |
+
+The team prioritized PCB design, manufacturing,
+assembly, sensor functionality, and communication
+between subsystems.
+
+The unexpected humidity sensor failure required
+the team to adapt its original design. Replacing
+the failed sensor with a day/night sensor allowed
+the team to retain the modular system architecture
+without requiring a complete system redesign.
+
+## 8. Conclusion
+
+Although the final prototype differed from the
+original design concepts, the ideation process
+helped establish the primary functional requirements
+and overall system architecture.
+
+The final system focused on atmospheric pressure
+measurement, ambient light measurement, day/night
+detection, UART communication, and displaying
+measurements to the user.
+
+Future development could restore humidity measurement
+and incorporate the physical protection, portability,
+and mounting features identified during ideation.
