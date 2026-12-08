@@ -36,8 +36,6 @@ prototype.
 
 ## Stakeholders
 
-## Stakeholders
-
 * **Target group:** Beginner hobbyists who have an interest in gardening, meteorology, environmental monitoring, or electronics.
 * **Target purchaser:** Gardening and meteorology enthusiasts or beginner hobbyists who want an affordable and easy-to-use way to monitor local environmental conditions.
 * **Customer service:** Responsible for providing users with instructions for setup, operation, troubleshooting, and interpretation of sensor measurements through an instruction manual and instructional video.
