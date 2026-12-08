@@ -20,11 +20,25 @@ From our initial team discussions, our team charter formed to be:
 ---
 ## Product Mission Statement
 
-> "To design and construct a reliable, embedded system that delivers accurate data processing and transparent hardware feedback for practical user applications."
+> "To design and construct a reliable, modular embedded
+system that accurately measures, processes, communicates,
+and displays environmental data through integrated
+hardware and software."
 
-**Mission Context:**  
-This mission statement defines the distilled purpose of our physical device. Our goal is to bridge the gap between low-level hardware control and clear system status representation, prioritizing functional stability, modular design, and user accessibility.
+**Mission Context:**
 
+The Weather Reader was developed to provide users with
+accessible environmental measurements through a central
+LCD display.
+
+The final system incorporates four interconnected
+PCBs responsible for atmospheric pressure sensing,
+humidity sensing, light sensing, and displaying
+environmental measurements.
+
+The system prioritizes functional reliability,
+modular hardware design, accurate data processing,
+and effective communication between subsystems.
 ---
 ## Communication Plan
 
@@ -66,6 +80,30 @@ This mission statement defines the distilled purpose of our physical device. Our
 | **Project Monitor** | Brendan Laskowski | Tracks progress relative to the project schedule and Gantt chart |
 
 * **Technical Task Allocation:** responsibilities (firmware, PCB capture, hardware testing) will be assigned based on individual skill goals and reviewed during weekly meetings.
+
+---
+## Final Technical Organization
+
+The final Weather Reader system consists of four
+individually developed embedded subsystems:
+
+- Atmospheric pressure sensing
+- Humidity sensing
+- Light sensing
+- Central LCD display
+
+Each team member was responsible for the component
+selection, electrical design, PCB layout, manufacturing
+preparation, assembly, firmware development, and
+verification of their individual subsystem.
+
+The team collectively coordinated communication
+protocols, hardware interfaces, subsystem integration,
+troubleshooting, and final system verification.
+
+This modular approach allowed individual team members
+to develop their subsystems independently while
+maintaining compatibility with the overall system.
 
 ---
 
