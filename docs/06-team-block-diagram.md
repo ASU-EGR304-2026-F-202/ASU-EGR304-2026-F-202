@@ -28,7 +28,7 @@ development of the team block diagram:
 
 ## Final Team Block Diagram
 
-<img width="1167" height="822" alt="Final Team Block Diagram" src="https://github.com/user-attachments/assets/8374a7d5-2f82-45af-b17f-0fd5016c8a6e" />
+<img width="750" height="539" alt="image" src="https://github.com/user-attachments/assets/dd51d6ad-4ce4-4243-a949-87bf0ab50948" />
 
 **Figure 1:** Final environmental monitoring system
 block diagram.
