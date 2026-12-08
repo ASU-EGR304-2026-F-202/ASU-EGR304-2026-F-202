@@ -2,6 +2,7 @@ site_name: ASU-EGR304-2026-F-202
 site_url: https://asu-egr304-2026-f-202.github.io/ASU-EGR304-2026-F-202/
 repo_url: https://github.com/ASU-EGR304-2026-F-202/ASU-EGR304-2026-F-202
 edit_uri: edit/main/docs/
+
 nav:
   - Home: index.md
   - Team Organization: 02-Team-Organization.md
@@ -9,8 +10,12 @@ nav:
   - Product Requirements: 04-Product-Requirements.md
   - Design Ideation: 05-design-ideation.md
   - Block Diagram: 06-team-block-diagram.md
+  - Team Reflection: 07-Reflection.md
+  - Team Version 2.0: 08-Team-Version-2.md
+  - Team Resources: 10-Resources.md
   - Appendix:
       - Team Organization: Appendix/App-Team-Org.md
+
 theme:
   name: material
   custom_dir: custom_theme/
@@ -25,20 +30,17 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - toc.follow    
+    - toc.follow
     - navigation.top
     - navigation.path
     - navigation.indexes
     - navigation.prune
     - content.action.edit
     - navigation.footer
-#    - navigation.sections
-#    - navigation.expand
-#    - navigation.instant # doesn't work that well
 
 markdown_extensions:
-  - attr_list #add attributes using curly brackets to images, see https://squidfunk.github.io/mkdocs-material/reference/images/
-  - md_in_html # see https://squidfunk.github.io/mkdocs-material/reference/images/
+  - attr_list
+  - md_in_html
   - footnotes
   - pymdownx.arithmatex:
       generic: true
@@ -53,26 +55,26 @@ draft_docs: |
   **/*_unpublished.md
   **/*_draft.md
   **/*_draft**
-  
+
 plugins:
   - search
-  - glightbox # allow resize images, see https://squidfunk.github.io/mkdocs-material/reference/images/
+  - glightbox
 
 extra_css:
-  - stylesheets/extra.css  
+  - stylesheets/extra.css
 
 extra_javascript:
- - javascripts/mathjax.js
- - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-    
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
 not_in_nav: |
   static
-  
-copyright: "Copyright &copy; 2026 Fall EGR304 Team 202
+
+copyright: "Copyright &copy; 2026 Fall EGR304 Team 202"
 
 extra:
   generator: false
   social:
     - icon: fontawesome/regular/file-code
       link: /2025_fall
-      name: 2023 Site    
+      name: 2023 Site
