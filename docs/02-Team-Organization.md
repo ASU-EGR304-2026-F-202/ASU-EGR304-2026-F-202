@@ -27,18 +27,22 @@ hardware and software."
 
 **Mission Context:**
 
-The Weather Reader was developed to provide users with
-accessible environmental measurements through a central
-LCD display.
+**Mission Context:**
+
+The Weather Reader was developed to provide beginner
+hobbyists with accessible environmental measurements
+through a central LCD display.
 
 The final system incorporates four interconnected
 PCBs responsible for atmospheric pressure sensing,
-humidity sensing, light sensing, and displaying
-environmental measurements.
+day/night detection, ambient light intensity sensing,
+and displaying environmental measurements.
 
 The system prioritizes functional reliability,
 modular hardware design, accurate data processing,
-and effective communication between subsystems.
+ease of use, and effective communication between
+subsystems.
+
 ---
 ## Communication Plan
 
@@ -88,8 +92,8 @@ The final Weather Reader system consists of four
 individually developed embedded subsystems:
 
 - Atmospheric pressure sensing
-- Humidity sensing
-- Light sensing
+- Day/night detection
+- Ambient light intensity sensing
 - Central LCD display
 
 Each team member was responsible for the component
