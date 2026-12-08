@@ -62,7 +62,7 @@ The photograph below shows the completed Weather Reader
 system, including all four individual PCBs and their
 associated connections.
 
-<!-- INSERT FINAL TEAM SYSTEM PHOTOGRAPH HERE -->
+<img width="1195" height="1592" alt="image" src="https://github.com/user-attachments/assets/0934f7fd-e73c-46bd-ad2b-62d3ae6873ce" />
 
 ## Team Members and Individual Datasheets
 
